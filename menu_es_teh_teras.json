@@ -1,0 +1,119 @@
+{
+  "_catatan": "Data CONTOH. Harga dan nama menu silakan disesuaikan dengan kondisi kedai Anda sebelum dipakai.",
+  "currency": "IDR",
+  "categories": [
+    { "name": "Es Teh", "sort_order": 1 },
+    { "name": "Teh Susu", "sort_order": 2 },
+    { "name": "Teh Buah", "sort_order": 3 },
+    { "name": "Teh Panas", "sort_order": 4 },
+    { "name": "Makanan Ringan", "sort_order": 5 }
+  ],
+  "toppings": [
+    { "name": "Boba", "price": 3000 },
+    { "name": "Jelly", "price": 3000 },
+    { "name": "Nata de Coco", "price": 3000 },
+    { "name": "Foam Keju", "price": 5000 },
+    { "name": "Lemon Slice", "price": 2000 }
+  ],
+  "products": [
+    {
+      "category": "Es Teh",
+      "name": "Es Teh Original",
+      "description": "Teh seduh klasik, segar dan tidak terlalu manis.",
+      "variants": [ { "name": "Regular", "price": 5000 }, { "name": "Large", "price": 7000 } ]
+    },
+    {
+      "category": "Es Teh",
+      "name": "Es Teh Manis Teras",
+      "description": "Teh manis khas Es Teh Teras.",
+      "variants": [ { "name": "Regular", "price": 6000 }, { "name": "Large", "price": 8000 } ]
+    },
+    {
+      "category": "Es Teh",
+      "name": "Es Teh Lemon",
+      "description": "Teh dengan perasan lemon segar.",
+      "variants": [ { "name": "Regular", "price": 8000 }, { "name": "Large", "price": 11000 } ]
+    },
+    {
+      "category": "Teh Susu",
+      "name": "Es Teh Susu",
+      "description": "Teh dengan susu creamy.",
+      "variants": [ { "name": "Regular", "price": 10000 }, { "name": "Large", "price": 13000 } ]
+    },
+    {
+      "category": "Teh Susu",
+      "name": "Es Teh Tarik",
+      "description": "Teh tarik dingin, gurih manis.",
+      "variants": [ { "name": "Regular", "price": 11000 }, { "name": "Large", "price": 14000 } ]
+    },
+    {
+      "category": "Teh Susu",
+      "name": "Es Teh Brown Sugar",
+      "description": "Teh susu dengan gula aren.",
+      "variants": [ { "name": "Regular", "price": 12000 }, { "name": "Large", "price": 15000 } ]
+    },
+    {
+      "category": "Teh Buah",
+      "name": "Es Teh Leci",
+      "description": "Teh dengan sirup dan buah leci.",
+      "variants": [ { "name": "Regular", "price": 10000 }, { "name": "Large", "price": 13000 } ]
+    },
+    {
+      "category": "Teh Buah",
+      "name": "Es Teh Markisa",
+      "description": "Teh dengan markisa segar.",
+      "variants": [ { "name": "Regular", "price": 10000 }, { "name": "Large", "price": 13000 } ]
+    },
+    {
+      "category": "Teh Buah",
+      "name": "Es Teh Peach",
+      "description": "Teh rasa persik yang ringan.",
+      "variants": [ { "name": "Regular", "price": 10000 }, { "name": "Large", "price": 13000 } ]
+    },
+    {
+      "category": "Teh Panas",
+      "name": "Teh Panas Tawar",
+      "description": "Teh seduh hangat tanpa gula.",
+      "variants": [ { "name": "Regular", "price": 4000 } ]
+    },
+    {
+      "category": "Teh Panas",
+      "name": "Teh Panas Manis",
+      "description": "Teh seduh hangat dengan gula.",
+      "variants": [ { "name": "Regular", "price": 5000 } ]
+    },
+    {
+      "category": "Makanan Ringan",
+      "name": "Kentang Goreng",
+      "description": "Kentang goreng renyah.",
+      "variants": [ { "name": "Porsi", "price": 12000 } ]
+    },
+    {
+      "category": "Makanan Ringan",
+      "name": "Roti Bakar Cokelat",
+      "description": "Roti bakar isi cokelat.",
+      "variants": [ { "name": "Porsi", "price": 13000 } ]
+    }
+  ],
+  "ingredients": [
+    { "name": "Teh seduh (konsentrat)", "unit": "ml", "stock": 5000, "min_stock": 1000 },
+    { "name": "Gula cair", "unit": "ml", "stock": 3000, "min_stock": 500 },
+    { "name": "Susu", "unit": "ml", "stock": 4000, "min_stock": 800 },
+    { "name": "Gelas Regular", "unit": "pcs", "stock": 200, "min_stock": 40 },
+    { "name": "Gelas Large", "unit": "pcs", "stock": 150, "min_stock": 30 },
+    { "name": "Sedotan", "unit": "pcs", "stock": 300, "min_stock": 50 }
+  ],
+  "default_settings": {
+    "store_name": "Es Teh Teras",
+    "store_address": "Alamat kedai Anda",
+    "store_phone": "08xx-xxxx-xxxx",
+    "receipt_footer": "Terima kasih, sampai jumpa lagi!",
+    "tax_percent": 0,
+    "rounding_to": 0,
+    "theme_mode": "system"
+  },
+  "default_users": [
+    { "name": "Owner", "role": "owner", "pin": "123456" },
+    { "name": "Kasir 1", "role": "kasir", "pin": "1111" }
+  ]
+}
